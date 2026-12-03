@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="am">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Portfolio</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+Ethiopic:wght@400;600;800&family=Sora:wght@400;600;800&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+ <div class="bar">
+  <a class="logo" href="#about"><span class="mini"><img src="images/avatar.jpg" alt="" width="38" height="38"></span><span data-t="name"></span></a>
+  <div class="lang" id="lang" role="group" aria-label="Language"></div>
+  <button id="th" aria-label="Theme">◐</button>
+ </div>
+ <nav>
+  <a href="#about" data-t="about"></a><a href="#skills" data-t="skills"></a><a href="#build" data-t="build"></a><a href="#projects" data-t="projects"></a><a href="#learning" data-t="learning"></a><a href="#contact" data-t="contact"></a>
+ </nav>
+</header>
+<main>
+ <section id="about">
+  <img class="ph" src="images/profile.jpg" alt="Mehari Geta Mihrete" width="200" height="200">
+  <p class="nm" data-t="name"></p>
+  <span class="role" data-t="role"></span>
+  <h1 data-t="hero"></h1>
+  <p class="lead" data-t="lead"></p>
+  <div class="cta"><a href="#projects" data-t="projects"></a><a href="#contact" data-t="contact"></a></div>
+ </section>
+ <section id="skills"><h2 data-t="skills"></h2>
+  <div class="grp"><h3 data-t="g1"></h3><div class="tags"><span>C++</span><span>Java</span><span>Python</span><span>Kotlin</span><span>Dart</span><span>PHP</span><span>HTML</span><span>CSS</span></div></div>
+  <div class="grp"><h3 data-t="g2"></h3><div class="tags"><span>Flutter</span><span>Laravel</span><span>React</span><span>Node.js</span><span>Next.js</span></div></div>
+  <div class="grp"><h3 data-t="g3"></h3><div class="tags"><span>MySQL</span><span>PostgreSQL</span><span>MongoDB</span></div></div>
+ </section>
+ <section id="build"><h2 data-t="build"></h2>
+  <div class="g">
+   <div class="c"><h3 data-t="web"></h3></div><div class="c"><h3 data-t="sys"></h3></div><div class="c"><h3 data-t="app"></h3></div><div class="c"><h3 data-t="port"></h3></div>
+  </div></section>
+ <section id="projects"><h2 data-t="projects"></h2>
+  <div class="g">
+   <article class="c"><h3>Merejja App</h3><p data-t="pdesc"></p><div class="tags"><span>Java</span><span>JavaFX</span></div><a href="#" data-t="view"></a></article>
+   <article class="c"><h3>Hotel_System</h3><p data-t="pdesc"></p><div class="tags"><span>Laravel</span><span>React</span></div><a href="#" data-t="view"></a></article>
+  </div></section>
+ <section id="learning"><h2 data-t="learnh"></h2>
+  <div class="c edu"><ul><li data-t="e1"></li><li data-t="e2"></li><li data-t="e3"></li><li data-t="e4"></li></ul></div></section>
+ <section id="contact"><h2 data-t="contact"></h2>
+  <div class="g ct">
+   <a class="c" href="mailto:meharigeta6@gmail.com">Email <span>meharigeta6@gmail.com</span></a>
+   <a class="c" href="tel:+251924855284">Tel <span>+251 924 855 284</span></a>
+   <a class="c" href="https://t.me/meh2485">Telegram <span>@meh2485</span></a>
+   <a class="c" href="https://github.com/meharigeta">GitHub <span>meharigeta</span></a>
+   <a class="c" href="https://www.linkedin.com/in/MehariGetaMihretie">LinkedIn <span>MehariGetaMihretie</span></a>
+  </div></section>
+</main>
+<footer data-t="foot"></footer>
+<script src="script.js"></script>
+</body>
+</html>
